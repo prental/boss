@@ -1,0 +1,1 @@
+export default function WhyUs() { return <div className='p-6'>Why Choose Us Page</div>; }
